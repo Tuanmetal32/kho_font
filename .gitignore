@@ -1,0 +1,10 @@
+*.ttf
+*.TTF
+*.otf
+*.pfb
+*.pfm
+*.cred
+*.log
+log.txt
+run*.out
+__pycache__/

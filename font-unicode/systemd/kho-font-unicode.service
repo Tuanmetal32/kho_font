@@ -1,0 +1,7 @@
+[Unit]
+Description=Tai font Unicode tieng Viet mien phi/thuong mai len NAS (kho-font-unicode)
+[Service]
+Type=oneshot
+WorkingDirectory=/home/laodoc32/Claude/kho-font-unicode
+ExecStart=/usr/bin/python3 /home/laodoc32/Claude/kho-font-unicode/tai-font-unicode.py
+TimeoutStartSec=3h

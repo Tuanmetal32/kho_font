@@ -1,0 +1,7 @@
+[Unit]
+Description=Moi Chu nhat 10:07 tai/cap nhat font Unicode tieng Viet cho kho font
+[Timer]
+OnCalendar=Sun *-*-* 10:07:00
+Persistent=true
+[Install]
+WantedBy=timers.target
